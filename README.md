@@ -21,12 +21,16 @@
 * **Information-Rich Understanding:** Maximizes performance on high-resolution benchmarks by preserving critical visual details.
 * **Versatile Architecture:** Applicable to various MLLM backbones like LLaVA-NeXT and Qwen2-VL.
 
+## 📖 Overview
+PinPoint is a two-stage framework that identifies instruction-relevant image regions and refines them to extract fine-grained visual features — achieving superior accuracy while reducing computational overhead by minimizing irrelevant visual tokens.
+
+<img src="assets/teaser.png" width="60%">
+
 ## 🌈 Qualitative Results
 ![Qualitative Results](assets/qualitative_results.png)
 > Visualization of instruction-relevant regions identified by PinPoint.
 
 ## 📈 Quantitative Results
-*(Please insert your quantitative result tables here. Example below)*
 ![Quantitative Results](assets/quantitative_results.png)
 
 ---
