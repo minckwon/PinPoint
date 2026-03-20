@@ -4,17 +4,17 @@
 
 **Mincheol Kwon**<sup>1</sup>, **Minseung Lee**<sup>1</sup>, **Seonga Choi**<sup>1</sup>, **Miso Choi**<sup>1</sup>, <br>
 **Kyeongjin Oh**<sup>2</sup>, **Hyunyoung Lee**<sup>2</sup>, **Cheonyoung Park**<sup>2</sup>, **Yongho Song**<sup>2</sup>, <br>
-**Seunghyun Park**<sup>3</sup>, **Jinkyu Kim**<sup>1</sup>
+**Seunghyun Park**<sup>3†</sup>, **Jinkyu Kim**<sup>1,4†</sup>
 
-<sup>1</sup>Korea University &nbsp;&nbsp; <sup>2</sup>KT Corporation &nbsp;&nbsp; <sup>3</sup>Soongsil University
+<sup>1</sup>Korea University &nbsp;&nbsp; <sup>2</sup>KT Corporation &nbsp;&nbsp; <sup>3</sup>Soongsil University &nbsp;&nbsp; <sup>4</sup> Kakao Mobility
 
 </div>
 
 ---
 
 ## 📢 News
-* **[2025-XX-XX]** Code and models for **PinPoint** are released! 🔥
-* **[2025-XX-XX]** Paper is available on Arxiv.
+* Our paper has been accepted to **CVPR 2026**! 🎉
+* **[2026-03-20]** Code and models for **PinPoint** are released! 🔥
 
 ## ✨ Highlights
 * **Instruction-Aware Region Selection:** Unlike previous pruning methods, PinPoint identifies regions relevant to the specific user instruction.
@@ -27,7 +27,7 @@
 
 ## 📈 Quantitative Results
 *(Please insert your quantitative result tables here. Example below)*
-![Quantitative Results](assets/quantatative_results.png)
+![Quantitative Results](assets/quantitative_results.png)
 
 ---
 
@@ -93,14 +93,15 @@ python PinPoint-Qwen/qwen_pinpoint_inference.py
 ## 🙏 Acknowledgements
 This project is based on [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT) and [Qwen2-VL](https://github.com/QwenLM/Qwen2-VL). We thank the authors for their great works.
 
-## ✏️ Citation
+<!-- ## ✏️ Citation
 If you find our work useful in your research, please consider citing:
 
 ```bibtex
-@article{kwon2025focus,
+@inproceedings{kwon2026focus,
   title={Focus, Don’t Prune: Identifying Instruction-Relevant Regions for Information-Rich Image Understanding},
   author={Kwon, Mincheol and Lee, Minseung and Choi, Seonga and Choi, Miso and Oh, Kyeongjin and Lee, Hyunyoung and Park, Cheonyoung and Song, Yongho and Park, Seunghyun and Kim, Jinkyu},
-  journal={arXiv preprint arXiv:XXXX.XXXXX},
-  year={2025}
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year={2026}
 }
 ```
+-->
