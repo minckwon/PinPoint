@@ -25,6 +25,7 @@
 <div align="center">
 <img src="assets/teaser.png" width="60%">
 </div>
+
 Existing token pruning methods rely on attention weights to discard visual tokens, but attention maps can be unreliable — often removing task-critical information and causing hallucinations. **PinPoint takes the opposite approach**: instead of pruning tokens after the fact, it first *identifies instruction-relevant image regions* and then extracts fine-grained visual features only from those regions. This leads to a compact set of tokens that is richer in answer-relevant information — **fewer tokens, higher accuracy**.
 
 
