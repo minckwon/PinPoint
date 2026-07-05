@@ -8,13 +8,14 @@
 
 <sup>1</sup>Korea University &nbsp;&nbsp; <sup>2</sup>KT Corporation &nbsp;&nbsp; <sup>3</sup>Soongsil University &nbsp;&nbsp; <sup>4</sup> Kakao Mobility
 
-[![arXiv](https://img.shields.io/badge/arXiv-2603.22815-b31b1b.svg)](https://arxiv.org/abs/2603.22815)
+[![arXiv](https://img.shields.io/badge/arXiv-2603.22815-b31b1b.svg)](https://arxiv.org/abs/2603.22815) [![YouTube](https://img.shields.io/badge/YouTube-Video-red.svg?logo=youtube)](https://youtu.be/LdhlIEDQLMY)
 
 </div>
 
 ---
 
 ## 📢 News
+* **[2026-05-19]** Check out our **[YouTube video](https://youtu.be/LdhlIEDQLMY)**! 🎬
 * **[2026-03-24]** Our paper is now available on **[arXiv](https://arxiv.org/abs/2603.22815)**! 📄
 * Our paper has been accepted to **CVPR 2026**! 🎉
 * **[2026-03-20]** Code and models for **PinPoint** are released! 🔥
