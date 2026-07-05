@@ -8,7 +8,7 @@
 
 <sup>1</sup>Korea University &nbsp;&nbsp; <sup>2</sup>KT Corporation &nbsp;&nbsp; <sup>3</sup>Soongsil University &nbsp;&nbsp; <sup>4</sup> Kakao Mobility
 
-[![arXiv](https://img.shields.io/badge/arXiv-2603.22815-b31b1b.svg)](https://arxiv.org/abs/2603.22815) [![YouTube](https://img.shields.io/badge/YouTube-Video-red.svg?logo=youtube)](https://youtu.be/LdhlIEDQLMY)
+[![arXiv](https://img.shields.io/badge/arXiv-2603.22815-b31b1b.svg)](https://arxiv.org/abs/2603.22815) [![CVPR](https://img.shields.io/badge/CVPR-2026-blue.svg)](https://openaccess.thecvf.com/content/CVPR2026/html/Kwon_Focus_Dont_Prune_Identifying_Instruction-Relevant_Regions_for_Information-Rich_Image_Understanding_CVPR_2026_paper.html) [![YouTube](https://img.shields.io/badge/YouTube-Video-red.svg?logo=youtube)](https://youtu.be/LdhlIEDQLMY)
 
 </div>
 
