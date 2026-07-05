@@ -8,11 +8,14 @@
 
 <sup>1</sup>Korea University &nbsp;&nbsp; <sup>2</sup>KT Corporation &nbsp;&nbsp; <sup>3</sup>Soongsil University &nbsp;&nbsp; <sup>4</sup> Kakao Mobility
 
+[![arXiv](https://img.shields.io/badge/arXiv-2603.22815-b31b1b.svg)](https://arxiv.org/abs/2603.22815)
+
 </div>
 
 ---
 
 ## 📢 News
+* **[2026-03-24]** Our paper is now available on **[arXiv](https://arxiv.org/abs/2603.22815)**! 📄
 * Our paper has been accepted to **CVPR 2026**! 🎉
 * **[2026-03-20]** Code and models for **PinPoint** are released! 🔥
 
@@ -100,15 +103,16 @@ python PinPoint-Qwen/qwen_pinpoint_inference.py
 ## 🙏 Acknowledgements
 This project is based on [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT) and [Qwen2-VL](https://github.com/QwenLM/Qwen2-VL). We thank the authors for their great works.
 
-<!-- ## ✏️ Citation
+## ✏️ Citation
 If you find our work useful in your research, please consider citing:
 
 ```bibtex
-@inproceedings{kwon2026focus,
-  title={Focus, Don’t Prune: Identifying Instruction-Relevant Regions for Information-Rich Image Understanding},
-  author={Kwon, Mincheol and Lee, Minseung and Choi, Seonga and Choi, Miso and Oh, Kyeongjin and Lee, Hyunyoung and Park, Cheonyoung and Song, Yongho and Park, Seunghyun and Kim, Jinkyu},
-  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-  year={2026}
+@InProceedings{Kwon_2026_CVPR,
+    author    = {Kwon, Mincheol and Lee, Minseung and Choi, Seonga and Choi, Miso and Oh, Kyeongjin and Lee, Hyunyoung and Park, Cheonyoung and Song, Yongho and Park, Seunghyun and Kim, Jinkyu},
+    title     = {Focus, Don't Prune: Identifying Instruction-Relevant Regions for Information-Rich Image Understanding},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+    month     = {June},
+    year      = {2026},
+    pages     = {31900-31909}
 }
 ```
--->

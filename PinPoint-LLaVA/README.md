@@ -21,5 +21,5 @@ pip install --upgrade pip
 pip install -e ".[train]"
 pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url [https://download.pytorch.org/whl/cu121](https://download.pytorch.org/whl/cu121)
 pip install flash-attn==2.5.8 --no-build-isolation
-pip install accelerate==0.28.0 anls
+pip install accelerate==0.28.0 anls matplotlib
 ```
